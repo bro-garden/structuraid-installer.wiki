@@ -1,4 +1,4 @@
 # Contents
 
 - [[Home]]
-- [[Structuraid packaging process investigation]]
+- [[Packaging process investigation]]
